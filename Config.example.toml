@@ -1,0 +1,18 @@
+[ballerina.observe]
+tracingEnabled=true
+tracingProvider="arize"
+
+[ballerinax.arize]
+agentHostname="localhost"
+agentPort=4317
+samplerType="const"
+samplerParam=1.0
+reporterFlushInterval=1
+reporterBufferSize=10
+
+# [ballerina.log] 
+# level = "DEBUG"
+
+[ballerina.ai.wso2ProviderConfig]
+serviceUrl = "https://dev-tools.wso2.com/ballerina-copilot/v2.0"
+accessToken = ""
